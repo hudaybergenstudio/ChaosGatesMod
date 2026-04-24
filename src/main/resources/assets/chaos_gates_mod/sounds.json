@@ -1,0 +1,15 @@
+{
+  "music.menu.warhammer": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "chaos_gates_mod:music/menu/menu1",
+        "stream": true
+      },
+      {
+        "name": "chaos_gates_mod:music/menu/menu2",
+        "stream": true
+      }
+    ]
+  }
+}

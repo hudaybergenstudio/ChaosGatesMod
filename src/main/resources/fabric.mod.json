@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "chaos_gates_mod",
+  "version": "${version}",
+  "name": "Chaos Gates Mod",
+  "environment": "*",
+  "mixins": [
+    "chaos_gates_mod.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "org.mdis.chaos_gates_mod.ChaosGatesMod"
+    ],
+    "client": [
+      "org.mdis.chaos_gates_mod.MainMenuBackgroundClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.20.4",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
+
